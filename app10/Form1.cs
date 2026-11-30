@@ -170,7 +170,7 @@ namespace app10
 
                 sqlcmd.ExecuteNonQuery();
 
-                MessageBox.Show("Recored updated!");
+                MessageBox.Show("Recored updated!  Successfully");
                 this.Clear();
                 getAllRecoreds();
                 this.getAllRecords();

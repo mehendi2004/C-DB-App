@@ -209,7 +209,7 @@ namespace app10
 
                 sqlcmd.ExecuteNonQuery();
 
-                MessageBox.Show("Recored Delete!");
+                MessageBox.Show("Recored Delete Sucssefully!");
                 this.Clear();
                 this.getAllRecords();
                 CalltoGVD();
